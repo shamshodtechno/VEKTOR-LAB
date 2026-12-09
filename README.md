@@ -1,3 +1,5 @@
+Faylni ko'rib chiqdim — bu VEKTOR LAB Experiments Hub: Three.js va GLSL shader'lar bilan yozilgan bir faylli WebGL portfolio sahifasi. Endi shu loyiha uchun GitHub'ga mos README tayyorlayman.
+
 # VEKTOR LAB — Experiments Hub
 
 A single-file WebGL portfolio piece: a curved gallery of ten creative-code experiments, viewed through a virtual glass slab.
@@ -58,6 +60,11 @@ python -m http.server
 
 ## Project structure
 
+```
+.
+├── index.html   # everything: markup, styles, shaders, and logic
+└── README.md
+```
 
 All code is organized inside `index.html` in clear sections: data, renderer, shaders, layout helpers, sound, input, overlay, and the render loop.
 
@@ -75,3 +82,22 @@ Works in current versions of Chrome, Edge, Firefox, and Safari. Requires WebGL.
 ## Credits
 
 Designed and developed as part of a personal portfolio. Experiment imagery generated with AI image tooling and hosted on CDN.
+Tayyor ✅ README fayl HTML faylingiz yoniga yozildi: C:\Users\User Studio\Documents\README.md
+
+Undagi bo'limlar:
+
+Features — egri galereya, shisha (glass) shader effekti, List/Grid rejimi, detail overlay, title scramble, palette, SFX va boshqalar
+Controls — jadval ko'rinishida boshqaruv tugmalari
+Tech stack — Three.js r128, GLSL shader'lar, vanilla JS, WebAudio
+Getting started — loyihani qanday ochish/yurg'izish
+Project structure va Customizing — tajribalarni, palette va layout sozlamalarini qanday o'zgartirish
+Browser support va Credits
+README ingliz tilida yozildi, chunki loyihangizning o'zi ham ingliz tilida (VEKTOR LAB, experiment nomlari) va GitHub portfolio uchun shunday kengroq auditoriyaga mos bo'ladi. Agar o'zbekcha versiyasini ham xohlasangiz — ayting, qilib beraman.
+
+Ha, hammasi to'g'ri ✅
+
+Commit message: Create README.md — yaxshi
+Commit directly to the main branch tanlangan — sizga shu kerak
+Shunchaki yashil Commit changes tugmasini bosing. Shundan keyin README repo sahifasida chiroyli ko'rinishda paydo bo'ladi.
+
+Extended description bo'sh qolsa ham bo'ladi — majburiy emas.
