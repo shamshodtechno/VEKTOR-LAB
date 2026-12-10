@@ -1,4 +1,3 @@
-Faylni ko'rib chiqdim — bu VEKTOR LAB Experiments Hub: Three.js va GLSL shader'lar bilan yozilgan bir faylli WebGL portfolio sahifasi. Endi shu loyiha uchun GitHub'ga mos README tayyorlayman.
 
 # VEKTOR LAB — Experiments Hub
 
